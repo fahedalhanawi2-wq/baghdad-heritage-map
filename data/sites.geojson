@@ -1,0 +1,272 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "mustansiriya",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.3896,
+          33.3385
+        ]
+      },
+      "properties": {
+        "name_en": "Mustansiriya Madrasa",
+        "name_ar": "المدرسة المستنصرية",
+        "era": "abbasid",
+        "date_en": "Founded 1227, opened 1233",
+        "year_start": 1227,
+        "year_end": 1233,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mustansiriya_Madrasa",
+          "https://archnet.org/sites/3836"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "abbasid-palace",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.38352,
+          33.34307
+        ]
+      },
+      "properties": {
+        "name_en": "Abbasid Palace",
+        "name_ar": "القصر العباسي",
+        "era": "abbasid",
+        "date_en": "About 1180 to 1184",
+        "year_start": 1180,
+        "year_end": 1184,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Abbasid_Palace"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "zumurrud-khatun",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.37306,
+          33.33167
+        ]
+      },
+      "properties": {
+        "name_en": "Tomb of Zumurrud Khatun",
+        "name_ar": "قبر زمرد خاتون",
+        "era": "abbasid",
+        "date_en": "Completed about 1202",
+        "year_start": 1202,
+        "year_end": 1202,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Zumurrud_Khatun_Mosque_and_Mausoleum"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "khulafa-minaret",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.3977341,
+          33.3388633
+        ]
+      },
+      "properties": {
+        "name_en": "Minaret of Suq al-Ghazl (Caliphs' Mosque)",
+        "name_ar": "منارة سوق الغزل (جامع الخلفاء)",
+        "era": "ilkhanid",
+        "date_en": "Minaret 1279; mosque 1960 to 1964",
+        "year_start": 1279,
+        "year_end": 1964,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Al-Khulafa_Mosque"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "khan-murjan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.3925,
+          33.3386
+        ]
+      },
+      "properties": {
+        "name_en": "Khan Murjan",
+        "name_ar": "خان مرجان",
+        "era": "ilkhanid",
+        "date_en": "1356 to 1358",
+        "year_start": 1356,
+        "year_end": 1358,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Khan_Murjan"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "qishla",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.386,
+          33.3412
+        ]
+      },
+      "properties": {
+        "name_en": "The Qishla and its clock tower",
+        "name_ar": "القشلة وساعتها",
+        "era": "ottoman",
+        "date_en": "Begun 1861; clock tower finished about 1869 to 1871",
+        "year_start": 1861,
+        "year_end": 1871,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Qushla",
+          "https://en.wikipedia.org/wiki/Qushla_Clock_Tower",
+          "https://iraq.un.org/en/node/169914"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mutanabbi-street",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.3888,
+          33.3408
+        ]
+      },
+      "properties": {
+        "name_en": "Al-Mutanabbi Street",
+        "name_ar": "شارع المتنبي",
+        "era": "modern",
+        "date_en": "Named and opened in 1932; much older as a market",
+        "year_start": 1932,
+        "year_end": 1932,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mutanabbi_Street"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "iraq-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.3858,
+          33.3286
+        ]
+      },
+      "properties": {
+        "name_en": "Iraq Museum",
+        "name_ar": "المتحف العراقي",
+        "era": "modern",
+        "date_en": "Founded 1926; present building 1966",
+        "year_start": 1926,
+        "year_end": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Iraq_Museum"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shaheed-monument",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.44606,
+          33.34336
+        ]
+      },
+      "properties": {
+        "name_en": "Al-Shaheed Monument",
+        "name_ar": "نصب الشهيد",
+        "era": "modern",
+        "date_en": "1981 to 1983",
+        "year_start": 1981,
+        "year_end": 1983,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Al-Shaheed_Monument"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "gilani",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.40799,
+          33.33645
+        ]
+      },
+      "properties": {
+        "name_en": "Shrine of Abdul-Qadir al-Gilani",
+        "name_ar": "الحضرة القادرية",
+        "era": "shrine",
+        "date_en": "A 12th-century madrasa; shrine after 1166; dome 1535",
+        "year_start": 1166,
+        "year_end": 1535,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Mausoleum_of_Abdul-Qadir_Gilani"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "kadhimiya",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.33806,
+          33.38
+        ]
+      },
+      "properties": {
+        "name_en": "Al-Kadhimiya Shrine",
+        "name_ar": "العتبة الكاظمية",
+        "era": "shrine",
+        "date_en": "Present building from 1502 to 1524",
+        "year_start": 1502,
+        "year_end": 1524,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Al-Kadhimiya_Mosque"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "abu-hanifa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.358409,
+          33.372091
+        ]
+      },
+      "properties": {
+        "name_en": "Abu Hanifa Mosque",
+        "name_ar": "جامع أبي حنيفة",
+        "era": "shrine",
+        "date_en": "Mosque 985 or 986; shrine 1066 or 1067; rebuilt about 1534",
+        "year_start": 985,
+        "year_end": 1534,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Abu_Hanifa_Mosque"
+        ]
+      }
+    }
+  ]
+}

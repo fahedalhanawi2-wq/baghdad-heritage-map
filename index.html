@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Baghdad heritage map</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="Twelve historic sites in Baghdad on one map, in English and Arabic, with dates, sources and a walk through old Rusafa.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b5f63'/%3E%3Cpath d='M16 6c-4 5-6 8-6 12v8h12v-8c0-4-2-7-6-12z' fill='%23f3e7d3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#sites" data-i18n="skip">Skip to the list of sites</a>
+
+  <header class="top">
+    <div class="top-text">
+      <h1 data-i18n="title">Baghdad heritage map</h1>
+      <p data-i18n="lede">Twelve places that tell the city's story, from the Abbasid caliphs to the twentieth century. Each one has its dates, what you see today and where the information comes from.</p>
+    </div>
+    <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:lang">
+      <button type="button" data-daad-set="en" lang="en">English</button>
+      <button type="button" data-daad-set="ar" lang="ar">العربية</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel" id="sites" aria-labelledby="sites-title">
+      <h2 class="sr-only" id="sites-title" data-i18n="list.title">Sites</h2>
+
+      <div class="tools">
+        <label class="search">
+          <span class="sr-only" data-i18n="search.label">Search by name</span>
+          <input type="search" id="search" autocomplete="off" data-i18n-attr="placeholder:search.placeholder" placeholder="Search by name">
+        </label>
+        <div class="filters" id="filters" role="group" aria-label="Filter by period" data-i18n-attr="aria-label:filter.label"></div>
+        <p class="count" id="count" role="status" aria-live="polite"></p>
+      </div>
+
+      <ol class="list" id="list"></ol>
+      <p class="empty" id="empty" hidden data-i18n="list.empty">No site matches. Clear the search or choose another period.</p>
+
+      <section class="walk" aria-labelledby="walk-title">
+        <h2 id="walk-title" data-i18n="walk.title">A walk through old Rusafa</h2>
+        <p data-i18n="walk.intro">Six of the sites stand close together on the east bank. In this order they make one walk.</p>
+        <ol class="walk-stops" id="walk-stops"></ol>
+        <p class="note" id="walk-total"></p>
+        <button type="button" class="plain" id="walk-show" data-i18n="walk.show">Show the walk on the map</button>
+      </section>
+
+      <footer class="about">
+        <p data-i18n="about.independent">An independent student project. Not an official ArTourBagh or University of Bologna publication.</p>
+        <p data-i18n="about.check">Places close, reopen and change. Check locally before you visit, and tell me if something here is wrong.</p>
+        <p>
+          <span data-i18n="about.by">Built by</span>
+          <a href="https://github.com/fahedalhanawi2-wq"><bdi data-i18n="about.name">Fahed Alhanawi</bdi></a>.
+          <a href="https://github.com/fahedalhanawi2-wq/baghdad-heritage-map" data-i18n="about.source">Source, data and how to correct it</a>
+        </p>
+      </footer>
+    </section>
+
+    <section class="map-wrap" aria-labelledby="map-title">
+      <h2 class="sr-only" id="map-title" data-i18n="map.title">Map</h2>
+      <div id="map" dir="ltr" role="application" aria-label="Map of the sites" data-i18n-attr="aria-label:map.aria"></div>
+      <ul class="legend" id="legend" aria-label="Map key" data-i18n-attr="aria-label:legend.label"></ul>
+    </section>
+  </main>
+
+  <noscript><p class="noscript">This map needs JavaScript. The site list with sources is in <a href="data/sites.json">data/sites.json</a>.</p></noscript>
+
+  <script src="assets/daad.min.js"></script>
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

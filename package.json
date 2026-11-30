@@ -1,0 +1,14 @@
+{
+  "name": "baghdad-heritage-map",
+  "version": "1.0.0",
+  "description": "A bilingual (Arabic/English) interactive map of historic sites in Baghdad, with sourced descriptions and a walk through old Rusafa.",
+  "private": true,
+  "license": "MIT",
+  "author": "Fahed Alhanawi",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "geojson": "node scripts/build_geojson.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}

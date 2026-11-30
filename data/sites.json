@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "compiled": "2026-11-30",
+    "note": "Dates and descriptions follow the sources listed for each site. Where sources disagree the text says so. Coordinates are from the source named in coordinate_source and mark the site, not its entrance.",
+    "bbox": { "south": 33.22, "north": 33.42, "west": 44.25, "east": 44.5 }
+  },
+  "eras": ["abbasid", "ilkhanid", "ottoman", "modern", "shrine"],
+  "walk": ["abbasid-palace", "qishla", "mutanabbi-street", "mustansiriya", "khan-murjan", "khulafa-minaret"],
+  "sites": [
+    {
+      "id": "mustansiriya",
+      "era": "abbasid",
+      "year_start": 1227, "year_end": 1233,
+      "lat": 33.3385, "lon": 44.3896,
+      "coordinate_source": "Wikipedia infobox for the madrasa",
+      "name": { "en": "Mustansiriya Madrasa", "ar": "المدرسة المستنصرية" },
+      "date": { "en": "Founded 1227, opened 1233", "ar": "أُسست عام 1227 وافتُتحت عام 1233" },
+      "district": { "en": "Rusafa, on the east bank of the Tigris", "ar": "الرصافة، على الضفة الشرقية لدجلة" },
+      "summary": {
+        "en": "A college founded by the Abbasid caliph al-Mustansir, where law was the main subject. It is one of the few buildings left from Abbasid Baghdad and survived the Mongol siege of 1258. A two-storey brick building around a long courtyard, on the river.",
+        "ar": "مدرسة أسسها الخليفة العباسي المستنصر بالله، وكان الفقه أهم ما يُدرَّس فيها. من الأبنية القليلة الباقية من بغداد العباسية، وقد نجت من حصار المغول عام 1258. بناء من الآجر بطابقين حول فناء طويل، يطل على النهر."
+      },
+      "status": { "en": "Reported closed for maintenance since 2020; check before visiting.", "ar": "ذُكر أنها مغلقة للصيانة منذ 2020؛ تحقّق قبل الزيارة." },
+      "sources": [
+        { "title": "Wikipedia: Mustansiriya Madrasa", "url": "https://en.wikipedia.org/wiki/Mustansiriya_Madrasa" },
+        { "title": "Archnet: Madrasa al-Mustansiriyya", "url": "https://archnet.org/sites/3836" }
+      ]
+    },
+    {
+      "id": "abbasid-palace",
+      "era": "abbasid",
+      "year_start": 1180, "year_end": 1184,
+      "lat": 33.34307, "lon": 44.38352,
+      "coordinate_source": "Wikipedia infobox",
+      "name": { "en": "Abbasid Palace", "ar": "القصر العباسي" },
+      "date": { "en": "About 1180 to 1184", "ar": "نحو 1180 إلى 1184" },
+      "district": { "en": "Al-Maidan, Rusafa, by the river north of al-Mutanabbi Street", "ar": "الميدان، الرصافة، قرب النهر شمال شارع المتنبي" },
+      "summary": {
+        "en": "A brick complex from the last century of the Abbasid caliphate, usually attributed to Caliph al-Nasir, though the attribution is disputed. Its vaulted halls and carved brickwork are among the best that survive in the city. It is on Iraq's tentative list for World Heritage.",
+        "ar": "مجمّع من الآجر يعود إلى القرن الأخير من الخلافة العباسية، ويُنسب في الغالب إلى الخليفة الناصر لدين الله مع خلاف في هذه النسبة. أواوينه المعقودة وزخارفه الآجرية من أجمل ما بقي في المدينة. مدرج في القائمة التمهيدية العراقية للتراث العالمي."
+      },
+      "status": { "en": "Restored; used for cultural events.", "ar": "مرمَّم، وتقام فيه فعاليات ثقافية." },
+      "sources": [
+        { "title": "Wikipedia: Abbasid Palace", "url": "https://en.wikipedia.org/wiki/Abbasid_Palace" }
+      ]
+    },
+    {
+      "id": "zumurrud-khatun",
+      "era": "abbasid",
+      "year_start": 1202, "year_end": 1202,
+      "lat": 33.33167, "lon": 44.37306,
+      "coordinate_source": "Wikipedia infobox",
+      "name": { "en": "Tomb of Zumurrud Khatun", "ar": "قبر زمرد خاتون" },
+      "date": { "en": "Completed about 1202", "ar": "اكتمل نحو عام 1202" },
+      "district": { "en": "Karkh, on the west side of the city", "ar": "الكرخ، في الجانب الغربي من المدينة" },
+      "summary": {
+        "en": "The tomb of Zumurrud Khatun, mother of Caliph al-Nasir, built by her and her son. Its tall conical brick dome, made of tiers of small niches, is the landmark of the cemetery around it.",
+        "ar": "ضريح زمرد خاتون أم الخليفة الناصر لدين الله، بنته هي وابنها. قبته المخروطية العالية من الآجر، المؤلفة من صفوف من المقرنصات، أبرز معالم المقبرة المحيطة بها."
+      },
+      "status": { "en": "In use.", "ar": "قيد الاستعمال." },
+      "sources": [
+        { "title": "Wikipedia: Zumurrud Khatun Mosque and Mausoleum", "url": "https://en.wikipedia.org/wiki/Zumurrud_Khatun_Mosque_and_Mausoleum" }
+      ]
+    },
+    {
+      "id": "khulafa-minaret",
+      "era": "ilkhanid",
+      "year_start": 1279, "year_end": 1964,
+      "lat": 33.3388633, "lon": 44.3977341,
+      "coordinate_source": "Wikipedia infobox",
+      "name": { "en": "Minaret of Suq al-Ghazl (Caliphs' Mosque)", "ar": "منارة سوق الغزل (جامع الخلفاء)" },
+      "date": { "en": "Minaret 1279; mosque 1960 to 1964", "ar": "المنارة 1279؛ الجامع 1960 إلى 1964" },
+      "district": { "en": "Rusafa", "ar": "الرصافة" },
+      "summary": {
+        "en": "A brick minaret built in 1279, under Ilkhanid rule, on the site of the Abbasid caliphs' mosque. The mosque beside it is modern, designed by the Iraqi architect Mohamed Makiya and finished in 1964, and built around the old minaret.",
+        "ar": "منارة من الآجر شُيّدت عام 1279 في العهد الإيلخاني في موضع جامع الخلفاء العباسيين. أما الجامع المجاور فحديث، صمّمه المعماري العراقي محمد مكية واكتمل عام 1964، وبُني حول المنارة القديمة."
+      },
+      "status": { "en": "Reported in poor condition and closed for maintenance in 2024.", "ar": "ذُكر عام 2024 أنها في حال سيئة وأن الجامع مغلق للصيانة." },
+      "sources": [
+        { "title": "Wikipedia: Al-Khulafa Mosque", "url": "https://en.wikipedia.org/wiki/Al-Khulafa_Mosque" }
+      ]
+    },
+    {
+      "id": "khan-murjan",
+      "era": "ilkhanid",
+      "year_start": 1356, "year_end": 1358,
+      "lat": 33.3386, "lon": 44.3925,
+      "coordinate_source": "Wikipedia infobox",
+      "name": { "en": "Khan Murjan", "ar": "خان مرجان" },
+      "date": { "en": "1356 to 1358", "ar": "1356 إلى 1358" },
+      "district": { "en": "The old souk, Rusafa", "ar": "السوق القديم، الرصافة" },
+      "summary": {
+        "en": "A caravanserai, an inn for merchants, built by Amin al-Din Murjan, the Jalayirid governor of Baghdad. Unlike most khans its courtyard is roofed: great brick arches carry a ceiling about 13 metres high. It was a restaurant by the mid-1980s.",
+        "ar": "خان لإقامة التجار بناه أمين الدين مرجان، والي بغداد في العهد الجلائري. يختلف عن أغلب الخانات بأن فناءه مسقوف: عقود ضخمة من الآجر تحمل سقفاً يرتفع نحو 13 متراً. صار مطعماً في منتصف الثمانينيات."
+      },
+      "status": { "en": "Under restoration, led by the ALIPH foundation.", "ar": "قيد الترميم بإشراف مؤسسة ألِف." },
+      "sources": [
+        { "title": "Wikipedia: Khan Murjan", "url": "https://en.wikipedia.org/wiki/Khan_Murjan" }
+      ]
+    },
+    {
+      "id": "qishla",
+      "era": "ottoman",
+      "year_start": 1861, "year_end": 1871,
+      "lat": 33.3412, "lon": 44.386,
+      "coordinate_source": "AroundUs listing; Plizio gives 33.3414, 44.3858",
+      "name": { "en": "The Qishla and its clock tower", "ar": "القشلة وساعتها" },
+      "date": { "en": "Begun 1861; clock tower finished about 1869 to 1871", "ar": "بدأ البناء عام 1861؛ واكتمل برج الساعة نحو 1869 إلى 1871" },
+      "district": { "en": "Rusafa, on the east bank of the Tigris", "ar": "الرصافة، على الضفة الشرقية لدجلة" },
+      "summary": {
+        "en": "The Ottoman barracks and seat of government, started by the governor Namık Pasha and completed under Midhat Pasha. The clock tower woke the soldiers for training; sources give 1869 or 1871 for its completion. Today the garden is where visitors to al-Mutanabbi Street gather.",
+        "ar": "ثكنة العهد العثماني ومقر الحكم، بدأها الوالي نامق باشا واكتملت في عهد مدحت باشا. كانت الساعة توقظ الجنود للتدريب، وتذكر المصادر عام 1869 أو 1871 لاكتمال برجها. وحديقتها اليوم ملتقى زوار شارع المتنبي."
+      },
+      "status": { "en": "Open; hosts exhibitions and cultural events.", "ar": "مفتوحة، وتقام فيها معارض وفعاليات ثقافية." },
+      "sources": [
+        { "title": "Wikipedia: Qushla", "url": "https://en.wikipedia.org/wiki/Qushla" },
+        { "title": "Wikipedia: Qushla Clock Tower", "url": "https://en.wikipedia.org/wiki/Qushla_Clock_Tower" },
+        { "title": "United Nations in Iraq: Baghdad's Qishla", "url": "https://iraq.un.org/en/node/169914" }
+      ]
+    },
+    {
+      "id": "mutanabbi-street",
+      "era": "modern",
+      "year_start": 1932, "year_end": 1932,
+      "lat": 33.3408, "lon": 44.3888,
+      "coordinate_source": "Plizio listing (approximate: a point on the street)",
+      "name": { "en": "Al-Mutanabbi Street", "ar": "شارع المتنبي" },
+      "date": { "en": "Named and opened in 1932; much older as a market", "ar": "سُمّي وافتُتح عام 1932، وهو أقدم من ذلك سوقاً" },
+      "district": { "en": "Rusafa, running to the Tigris", "ar": "الرصافة، وينتهي عند دجلة" },
+      "summary": {
+        "en": "The street of Baghdad's booksellers, named after the poet al-Mutanabbi, whose statue stands at the river end. The Shabandar Café here has long been a meeting place for writers. A car bomb on 5 March 2007 killed 26 people; the street reopened on 18 December 2008.",
+        "ar": "شارع باعة الكتب في بغداد، يحمل اسم الشاعر المتنبي الذي يقوم تمثاله عند نهايته المطلة على النهر. فيه مقهى الشابندر، ملتقى الأدباء منذ زمن طويل. أودى تفجير سيارة مفخخة في 5 آذار 2007 بحياة 26 شخصاً، وأعيد افتتاح الشارع في 18 كانون الأول 2008."
+      },
+      "status": { "en": "Open and active.", "ar": "مفتوح وعامر بالحركة." },
+      "sources": [
+        { "title": "Wikipedia: Mutanabbi Street", "url": "https://en.wikipedia.org/wiki/Mutanabbi_Street" }
+      ]
+    },
+    {
+      "id": "iraq-museum",
+      "era": "modern",
+      "year_start": 1926, "year_end": 1966,
+      "lat": 33.3286, "lon": 44.3858,
+      "coordinate_source": "Wikipedia infobox",
+      "name": { "en": "Iraq Museum", "ar": "المتحف العراقي" },
+      "date": { "en": "Founded 1926; present building 1966", "ar": "أُسس عام 1926؛ والمبنى الحالي عام 1966" },
+      "district": { "en": "Al-Salihiyya, Karkh", "ar": "الصالحية، الكرخ" },
+      "summary": {
+        "en": "The national museum, founded in 1926 as the Baghdad Antiquities Museum with Gertrude Bell as director, and moved to this building in 1966. It holds the antiquities of Mesopotamia. About 15,000 objects were looted in 2003; it reopened to the public on 28 February 2015.",
+        "ar": "المتحف الوطني، أُسس عام 1926 باسم متحف الآثار في بغداد وكانت غيرترود بيل مديرته، وانتقل إلى هذا المبنى عام 1966. يضم آثار بلاد الرافدين. نُهبت منه نحو 15,000 قطعة عام 2003، وأعيد افتتاحه للجمهور في 28 شباط 2015."
+      },
+      "status": { "en": "Open; check opening days.", "ar": "مفتوح؛ تحقّق من أيام الدوام." },
+      "sources": [
+        { "title": "Wikipedia: Iraq Museum", "url": "https://en.wikipedia.org/wiki/Iraq_Museum" }
+      ]
+    },
+    {
+      "id": "shaheed-monument",
+      "era": "modern",
+      "year_start": 1981, "year_end": 1983,
+      "lat": 33.34336, "lon": 44.44606,
+      "coordinate_source": "Wikipedia infobox",
+      "name": { "en": "Al-Shaheed Monument", "ar": "نصب الشهيد" },
+      "date": { "en": "1981 to 1983", "ar": "1981 إلى 1983" },
+      "district": { "en": "East Baghdad, on the Rusafa side", "ar": "شرق بغداد، جانب الرصافة" },
+      "summary": {
+        "en": "A turquoise dome 40 metres high, split into two halves that stand apart on a round platform 190 metres across. Designed by the sculptor Ismail Fatah al-Turk with the architect Saman Kamal, it was built for the soldiers killed in the Iran-Iraq War and now commemorates all of Iraq's dead.",
+        "ar": "قبة فيروزية ارتفاعها 40 متراً مشطورة إلى نصفين متباعدين فوق منصة دائرية قطرها 190 متراً. صمّمها النحات إسماعيل فتاح الترك مع المعماري سامان كمال، وأقيمت لجنود قضوا في الحرب العراقية الإيرانية، وهي اليوم نصب لشهداء العراق جميعاً."
+      },
+      "status": { "en": "Standing; access varies.", "ar": "قائم؛ وتختلف إمكانية الدخول إليه." },
+      "sources": [
+        { "title": "Wikipedia: Al-Shaheed Monument", "url": "https://en.wikipedia.org/wiki/Al-Shaheed_Monument" }
+      ]
+    },
+    {
+      "id": "gilani",
+      "era": "shrine",
+      "year_start": 1166, "year_end": 1535,
+      "lat": 33.33645, "lon": 44.40799,
+      "coordinate_source": "Wikipedia infobox",
+      "name": { "en": "Shrine of Abdul-Qadir al-Gilani", "ar": "الحضرة القادرية" },
+      "date": { "en": "A 12th-century madrasa; shrine after 1166; dome 1535", "ar": "مدرسة من القرن الثاني عشر؛ وضريح بعد 1166؛ والقبة عام 1535" },
+      "district": { "en": "Bab al-Sheikh, Rusafa", "ar": "باب الشيخ، الرصافة" },
+      "summary": {
+        "en": "The tomb of Abdul-Qadir al-Gilani, founder of the Qadiriyya Sufi order, buried in 1166 in the school where he taught. The Safavids destroyed the shrine and the Ottoman sultan Suleiman the Magnificent rebuilt it with a dome in 1535. It is a mosque, a shrine and a library.",
+        "ar": "ضريح الشيخ عبد القادر الجيلاني مؤسس الطريقة القادرية، دُفن عام 1166 في المدرسة التي كان يدرّس فيها. هدم الصفويون الضريح ثم أعاد السلطان العثماني سليمان القانوني بناءه بقبة عام 1535. فيه جامع وضريح ومكتبة."
+      },
+      "status": { "en": "In daily use; dress and behave as in any place of worship.", "ar": "يُقصد يومياً؛ يُراعى فيه ما يُراعى في دور العبادة." },
+      "sources": [
+        { "title": "Wikipedia: Mausoleum of Abdul-Qadir Gilani", "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Abdul-Qadir_Gilani" }
+      ]
+    },
+    {
+      "id": "kadhimiya",
+      "era": "shrine",
+      "year_start": 1502, "year_end": 1524,
+      "lat": 33.38, "lon": 44.33806,
+      "coordinate_source": "Wikipedia infobox",
+      "name": { "en": "Al-Kadhimiya Shrine", "ar": "العتبة الكاظمية" },
+      "date": { "en": "Present building from 1502 to 1524", "ar": "البناء الحالي من 1502 إلى 1524" },
+      "district": { "en": "Kadhimiya, north-west Baghdad", "ar": "الكاظمية، شمال غرب بغداد" },
+      "summary": {
+        "en": "The shrine of Musa al-Kadhim and his grandson Muhammad al-Jawad, the seventh and ninth imams of Twelver Shia Islam. The present building goes back to the rebuilding ordered by the Safavid shah Ismail I. Its two gilded domes and four minarets are among the best-known sights of the city.",
+        "ar": "مرقد الإمامين موسى الكاظم وحفيده محمد الجواد، سابع أئمة الشيعة الاثني عشرية وتاسعهم. يعود البناء الحالي إلى إعادة الإعمار التي أمر بها الشاه إسماعيل الصفوي. قبتاه المذهّبتان ومناراته الأربع من أشهر معالم المدينة."
+      },
+      "status": { "en": "In daily use and very busy on pilgrimage days.", "ar": "يُقصد يومياً ويزدحم كثيراً في أيام الزيارات." },
+      "sources": [
+        { "title": "Wikipedia: Al-Kadhimiya Mosque", "url": "https://en.wikipedia.org/wiki/Al-Kadhimiya_Mosque" }
+      ]
+    },
+    {
+      "id": "abu-hanifa",
+      "era": "shrine",
+      "year_start": 985, "year_end": 1534,
+      "lat": 33.372091, "lon": 44.358409,
+      "coordinate_source": "Wikipedia infobox",
+      "name": { "en": "Abu Hanifa Mosque", "ar": "جامع أبي حنيفة" },
+      "date": { "en": "Mosque 985 or 986; shrine 1066 or 1067; rebuilt about 1534", "ar": "الجامع 985 أو 986؛ والضريح 1066 أو 1067؛ وأعيد بناؤه نحو 1534" },
+      "district": { "en": "Adhamiyah, north Baghdad", "ar": "الأعظمية، شمال بغداد" },
+      "summary": {
+        "en": "The mosque built around the tomb of Abu Hanifa, founder of the Hanafi school of law, and the reason the district is called Adhamiyah, after his title al-Imam al-Adham. Destroyed in 1508 and rebuilt under the Ottomans, it was damaged again in 2003 and repaired.",
+        "ar": "الجامع المقام حول ضريح الإمام أبي حنيفة النعمان مؤسس المذهب الحنفي، ومنه أخذت الأعظمية اسمها نسبة إلى لقبه الإمام الأعظم. هُدم عام 1508 وأعيد بناؤه في العهد العثماني، ثم تضرر عام 2003 ورُمّم."
+      },
+      "status": { "en": "In daily use.", "ar": "يُقصد يومياً." },
+      "sources": [
+        { "title": "Wikipedia: Abu Hanifa Mosque", "url": "https://en.wikipedia.org/wiki/Abu_Hanifa_Mosque" }
+      ]
+    }
+  ]
+}
