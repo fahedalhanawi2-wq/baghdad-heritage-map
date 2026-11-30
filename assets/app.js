@@ -87,17 +87,48 @@ const messages = {
   },
 };
 
-// One shape per period, so the key never depends on colour alone.
-const SHAPES = {
-  abbasid: { fill: '#0b5f63', path: '<circle cx="12" cy="12" r="9"/>' },
-  ilkhanid: { fill: '#9a5a2e', path: '<rect x="3.5" y="3.5" width="17" height="17"/>' },
-  ottoman: { fill: '#7a3b6b', path: '<path d="M12 2l10 10-10 10L2 12z"/>' },
-  modern: { fill: '#2f4b9b', path: '<path d="M12 2.5l10.5 18.5h-21z"/>' },
-  shrine: { fill: '#b07d12', path: '<path d="M12 2c-5 5-8 8-8 12.5V22h16v-7.5C20 10 17 7 12 2z"/>' },
+// One symbol and one colour per period, so the key never depends on colour alone.
+// Each symbol is drawn on a 24 by 24 grid and takes its colour from `currentColor`.
+const ERAS = {
+  // A pointed arch: the iwan of the Abbasid madrasa and palace.
+  abbasid: {
+    fill: '#0b5f63',
+    glyph: '<path d="M4.5 21V11.2C4.5 6.9 7.6 4 12 1.8c4.4 2.2 7.5 5.1 7.5 9.4V21h-3.4v-9.4c0-2.3-1.6-4.2-4.1-5.7-2.5 1.5-4.1 3.4-4.1 5.7V21z"/><path d="M3 21h18v1.8H3z"/>',
+  },
+  // A brick minaret with its balcony.
+  ilkhanid: {
+    fill: '#9a5a2e',
+    glyph: '<path d="M9.6 6.4c0-1.9 1.1-3.3 2.4-5 1.3 1.7 2.4 3.1 2.4 5z"/><path d="M10.2 6.4h3.6V9h-3.6zM7.4 9h9.2v2.3H7.4zM9.2 11.3h5.6V20.6H9.2zM6.6 20.6h10.800v2.2H6.6z"/>',
+  },
+  // A clock face, for the Qishla tower.
+  ottoman: {
+    fill: '#7a3b6b',
+    glyph: '<circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 6.8v5.4l3.5 2.1" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
+  },
+  // A public building: roof, columns and steps.
+  modern: {
+    fill: '#2f4b9b',
+    glyph: '<path d="M12 2.2 2.8 7.6v2.1h18.4V7.6zM5 11.3h2.8v6.6H5zM10.6 11.3h2.8v6.6h-2.8zM16.2 11.3H19v6.6h-2.8zM3.2 19.5h17.6V22H3.2z"/>',
+  },
+  // A dome with its finial.
+  shrine: {
+    fill: '#a8770f',
+    glyph: '<path d="M11.2.8h1.6v3.8h-1.6z"/><path d="M12 3.8c-1.2 2.5-7.6 4.6-7.6 10.1 0 1.6.6 3 1.6 4.1h12c1-1.1 1.6-2.5 1.6-4.1 0-5.5-6.4-7.6-7.6-10.1z"/><path d="M4.8 19.6h14.4v2.6H4.8z"/>',
+  },
 };
 
-const shapeSvg = (era) => (
-  `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="${SHAPES[era].fill}" stroke="#fff" stroke-width="1.5">${SHAPES[era].path}</g></svg>`
+/** A round badge with the period's symbol: used in the list, the filters and the key. */
+const badgeSvg = (era) => (
+  `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">`
+  + `<circle cx="12" cy="12" r="12" fill="${ERAS[era].fill}"/>`
+  + `<g transform="translate(5.04 5.04) scale(0.58)" fill="#fff" color="#fff">${ERAS[era].glyph}</g></svg>`
+);
+
+/** A map pin with the same symbol. Its tip, at the bottom centre, marks the place. */
+const pinSvg = (era) => (
+  `<svg viewBox="0 0 32 42" aria-hidden="true" focusable="false">`
+  + `<path d="M16 1.2C7.8 1.2 1.2 7.7 1.2 15.8c0 9.7 10.6 21 13.9 24.3a1.25 1.25 0 0 0 1.8 0c3.3-3.3 13.9-14.6 13.9-24.3C30.8 7.7 24.2 1.2 16 1.2z" fill="${ERAS[era].fill}" stroke="#fff" stroke-width="1.8"/>`
+  + `<g transform="translate(6.4 5.8) scale(0.8)" fill="#fff" color="#fff">${ERAS[era].glyph}</g></svg>`
 );
 
 const $ = (id) => document.getElementById(id);
@@ -132,14 +163,18 @@ const route = window.L.polyline(walkStops.map((site) => [site.lat, site.lon]), {
   color: '#9a5a2e', weight: 3, dashArray: '2 8', lineCap: 'round', interactive: false,
 }).addTo(map);
 
+const markFar = () => map.getContainer().classList.toggle('is-far', map.getZoom() < 15);
+map.on('zoomend', markFar);
+markFar();
+
 const markers = new Map();
 for (const site of sites) {
   const number = walkNumber.get(site.id);
   const icon = window.L.divIcon({
     className: 'pin',
-    html: shapeSvg(site.era) + (number ? `<span class="pin-number">${number}</span>` : ''),
-    iconSize: [26, 26],
-    iconAnchor: [13, 13],
+    html: pinSvg(site.era) + (number ? `<span class="pin-number">${number}</span>` : ''),
+    iconSize: [32, 42],
+    iconAnchor: [16, 41],
   });
   const marker = window.L.marker([site.lat, site.lon], { icon, keyboard: true, title: site.name[daad.lang] });
   marker.on('click', () => select(site.id, { fromMap: true }));
@@ -168,7 +203,7 @@ function renderFilters() {
   for (const era of data.eras) {
     const chip = el('button', 'chip');
     chip.type = 'button';
-    chip.innerHTML = shapeSvg(era);
+    chip.innerHTML = badgeSvg(era);
     chip.append(el('span', '', daad.t(`era.${era}`)));
     chip.setAttribute('aria-pressed', String(state.era === era));
     chip.addEventListener('click', () => { state.era = state.era === era ? null : era; render(); });
@@ -222,7 +257,7 @@ function renderList() {
     head.setAttribute('aria-expanded', String(open));
     head.setAttribute('aria-controls', `body-${site.id}`);
     const mark = el('span', 'site-mark');
-    mark.innerHTML = shapeSvg(site.era);
+    mark.innerHTML = badgeSvg(site.era);
     const text = el('span');
     text.append(el('span', 'site-name', site.name[lang]), el('span', 'site-date', site.date[lang]));
     head.append(mark, text);
@@ -242,11 +277,12 @@ function renderList() {
     const node = marker.getElement();
     if (node) {
       node.classList.toggle('is-selected', id === state.selected);
+      marker.setZIndexOffset(id === state.selected ? 1000 : 0);
       node.setAttribute('aria-label', byId.get(id).name[lang]);
       node.setAttribute('title', byId.get(id).name[lang]);
     }
     marker.unbindTooltip();
-    marker.bindTooltip(byId.get(id).name[lang], { direction: 'top', offset: [0, -12] });
+    marker.bindTooltip(byId.get(id).name[lang], { direction: 'top', offset: [0, -40] });
   }
 }
 
@@ -277,7 +313,7 @@ function renderLegend() {
   legend.textContent = '';
   for (const era of data.eras) {
     const item = el('li');
-    item.innerHTML = shapeSvg(era);
+    item.innerHTML = badgeSvg(era);
     item.append(el('span', '', daad.t(`era.${era}`)));
     legend.append(item);
   }

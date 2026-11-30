@@ -59,23 +59,25 @@ a { color: var(--tile); text-underline-offset: 0.2em; }
 .chip { appearance: none; font: inherit; font-size: 0.9rem; line-height: 1.3; padding: 0.3rem 0.65rem; border: 1px solid #9fb0b2; border-radius: 999px; background: #fff; color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: 0.4rem; }
 .chip:lang(ar) { font-size: 0.975rem; line-height: 1.6; }
 .chip[aria-pressed="true"] { background: var(--tile); border-color: var(--tile); color: #fff; }
-.chip svg { inline-size: 0.8rem; block-size: 0.8rem; flex: none; }
+.chip svg { inline-size: 1.15rem; block-size: 1.15rem; flex: none; margin-inline-start: -0.2rem; }
+.chip[aria-pressed="true"] svg circle { stroke: rgba(255, 255, 255, 0.85); stroke-width: 1.5; }
 .count { margin-block-start: 0.5rem; font-size: 0.875rem; color: var(--muted); }
 .count:lang(ar) { font-size: 0.95rem; }
 
 /* ---------- list ---------- */
 /* --tools-h is the height of the pinned search bar, set in app.js, so an opened site is not hidden behind it. */
 .site { border-block-end: 1px solid var(--rule); scroll-margin-block-start: var(--tools-h, 9rem); }
-.site-head { appearance: none; inline-size: 100%; text-align: start; font: inherit; color: inherit; background: none; border: 0; padding: 0.8rem 1.1rem; cursor: pointer; display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); column-gap: 0.7rem; align-items: start; }
+.site-head { appearance: none; inline-size: 100%; text-align: start; font: inherit; color: inherit; background: none; border: 0; padding: 0.8rem 1.1rem; cursor: pointer; display: grid; grid-template-columns: 2rem minmax(0, 1fr); column-gap: 0.75rem; align-items: start; }
 .site-head:hover { background: #f3f7f6; }
-.site-mark { inline-size: 1.4rem; block-size: 1.4rem; margin-block-start: 0.15rem; }
+.site-mark { inline-size: 2rem; block-size: 2rem; margin-block-start: 0.1rem; }
+.site-mark svg { display: block; inline-size: 100%; block-size: 100%; }
 .site-name { display: block; font-size: 1.15rem; font-weight: 600; line-height: 1.25; }
 .site-name:lang(ar) { line-height: 1.6; }
 .site-date { display: block; font-size: 0.925rem; color: var(--muted); }
 .site-date:lang(ar) { font-size: 1rem; }
 .site.is-open { background: #f6f9f8; box-shadow: inset 4px 0 0 var(--glaze); }
 [dir="rtl"] .site.is-open { box-shadow: inset -4px 0 0 var(--glaze); }
-.site-body { padding: 0 1.1rem 1rem; padding-inline-start: 3.4rem; }
+.site-body { padding: 0 1.1rem 1rem; padding-inline-start: 3.85rem; }
 .site-body p + p { margin-block-start: 0.6rem; }
 .site-body .where, .site-body .status { font-size: 0.95rem; color: var(--muted); }
 .site-body .where:lang(ar), .site-body .status:lang(ar) { font-size: 1rem; }
@@ -106,17 +108,24 @@ a { color: var(--tile); text-underline-offset: 0.2em; }
 .about:lang(ar) { font-size: 1rem; }
 
 /* ---------- map furniture ---------- */
-.pin { display: grid; place-items: center; }
-.pin svg { inline-size: 100%; block-size: 100%; filter: drop-shadow(0 1px 1.5px rgba(0, 0, 0, 0.45)); }
-.pin.is-selected svg { transform: scale(1.35); }
-.pin-number { position: absolute; inset-block-start: -0.55rem; inset-inline-end: -0.55rem; inline-size: 1.15rem; block-size: 1.15rem; border-radius: 50%; background: var(--brick); color: #fff; font: 600 0.7rem/1.15rem var(--serif); text-align: center; border: 1px solid #fff; }
+/* Pins grow from their tip, so the tip stays on the place when one is selected. */
+.pin svg { display: block; inline-size: 100%; block-size: 100%; overflow: visible; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.35)); transform-origin: 50% 98%; transition: transform 0.15s ease-out; }
+/* Zoomed out, the Rusafa pins crowd each other: draw them smaller and drop the walk numbers. */
+.is-far .pin svg { transform: scale(0.74); }
+.is-far .pin-number { display: none; }
+.pin:hover svg, .pin:focus-visible svg { transform: scale(1.12); }
+.pin.is-selected svg { transform: scale(1.4); }
+.pin:focus-visible { outline: none; }
+.pin:focus-visible svg { filter: drop-shadow(0 0 0 #fff) drop-shadow(0 0 3px var(--brick)) drop-shadow(0 0 3px var(--brick)); }
+.pin-number { position: absolute; top: -0.45rem; right: -0.5rem; inline-size: 1.2rem; block-size: 1.2rem; border-radius: 50%; background: #fff; color: var(--ink); font: 600 0.72rem/calc(1.2rem - 3px) var(--serif); text-align: center; border: 1.5px solid var(--ink); }
+.pin.is-selected .pin-number { top: -1.35rem; right: -0.95rem; }
 .leaflet-container { font-family: var(--serif); font-size: 0.95rem; }
 .leaflet-tooltip { font-family: var(--serif); font-size: 0.95rem; color: var(--ink); border: 0; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3); }
 /* The key sits at the physical left: Leaflet keeps its credit line at the right in both languages. */
-.legend { position: absolute; z-index: 800; bottom: 1.6rem; left: 0.75rem; background: rgba(253, 252, 249, 0.95); border: 1px solid var(--rule); border-radius: 4px; padding: 0.5rem 0.7rem; font-size: 0.875rem; display: grid; gap: 0.2rem; }
+.legend { position: absolute; z-index: 800; bottom: 1.6rem; left: 0.75rem; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18); background: rgba(253, 252, 249, 0.95); border: 1px solid var(--rule); border-radius: 4px; padding: 0.5rem 0.7rem; font-size: 0.875rem; display: grid; gap: 0.3rem; }
 .legend:lang(ar) { font-size: 0.95rem; }
 .legend li { display: flex; align-items: center; gap: 0.45rem; }
-.legend svg { inline-size: 0.9rem; block-size: 0.9rem; flex: none; }
+.legend svg { inline-size: 1.25rem; block-size: 1.25rem; flex: none; }
 .noscript { padding: 1rem; }
 
 /* ---------- phones: map on top, list below ---------- */

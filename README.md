@@ -14,7 +14,7 @@ It is an independent student project. It is not an official ArTourBagh or Univer
 
 ## What it does
 
-- Shows the twelve sites on an OpenStreetMap base, with a different marker shape for each period so the key does not depend on colour.
+- Shows the twelve sites on an OpenStreetMap base, with a pin for each site. Each period has its own symbol as well as its own colour (an arch, a minaret, a clock, a columned building, a dome), so the key does not depend on colour.
 - Lists the same sites beside the map. Choosing a site in the list moves the map, and choosing a marker opens the site in the list.
 - Filters by period and searches by name in either language.
 - Gives every site its own link, for example `#khan-murjan`.
