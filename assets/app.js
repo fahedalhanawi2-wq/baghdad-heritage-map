@@ -283,11 +283,17 @@ function renderLegend() {
   }
 }
 
+const tools = document.querySelector('.tools');
+// Tell the stylesheet how tall the pinned search bar is, so an opened site is not scrolled behind it.
+const setToolsHeight = () => document.documentElement.style.setProperty('--tools-h', `${tools.offsetHeight}px`);
+new ResizeObserver(setToolsHeight).observe(tools);
+
 function render() {
   renderFilters();
   renderList();
   renderWalk();
   renderLegend();
+  setToolsHeight();
 }
 
 // ---------- selection ----------
@@ -332,19 +338,17 @@ function fromHash() {
   if (byId.has(id)) select(id, { quiet: true });
 }
 
-const tools = document.querySelector('.tools');
-const setToolsHeight = () => document.documentElement.style.setProperty('--tools-h', `${tools.offsetHeight}px`);
-new ResizeObserver(setToolsHeight).observe(tools);
-setToolsHeight();
-
 daad.on(render);
 window.addEventListener('hashchange', fromHash);
 render();
 fromHash();
 // The web fonts change the height of the rows when they arrive. Once they have,
 // measure the map again and put a site opened from a link back in view.
-document.fonts.ready.then(() => {
+const settle = () => {
   map.invalidateSize();
+  setToolsHeight();
   const open = state.selected && $(`site-${state.selected}`);
   if (open) open.scrollIntoView({ block: 'start' });
-});
+};
+document.fonts.ready.then(settle);
+window.addEventListener('load', () => document.fonts.ready.then(settle), { once: true });
