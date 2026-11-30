@@ -309,7 +309,7 @@ function select(id, { fromMap = false, quiet = false } = {}) {
   if (!quiet) history.replaceState(null, '', `#${id}`);
   const item = $(`site-${id}`);
   if (item) {
-    if (fromMap || quiet) item.scrollIntoView({ block: 'nearest' });
+    if (fromMap || quiet) item.scrollIntoView({ block: 'start' });
     if (!quiet) item.querySelector('.site-head').focus({ preventScroll: !fromMap });
   }
 }
@@ -332,9 +332,19 @@ function fromHash() {
   if (byId.has(id)) select(id, { quiet: true });
 }
 
+const tools = document.querySelector('.tools');
+const setToolsHeight = () => document.documentElement.style.setProperty('--tools-h', `${tools.offsetHeight}px`);
+new ResizeObserver(setToolsHeight).observe(tools);
+setToolsHeight();
+
 daad.on(render);
 window.addEventListener('hashchange', fromHash);
 render();
 fromHash();
-// Leaflet measures its container once; measure again after the fonts and layout settle.
-setTimeout(() => map.invalidateSize(), 200);
+// The web fonts change the height of the rows when they arrive. Once they have,
+// measure the map again and put a site opened from a link back in view.
+document.fonts.ready.then(() => {
+  map.invalidateSize();
+  const open = state.selected && $(`site-${state.selected}`);
+  if (open) open.scrollIntoView({ block: 'start' });
+});

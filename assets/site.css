@@ -64,7 +64,8 @@ a { color: var(--tile); text-underline-offset: 0.2em; }
 .count:lang(ar) { font-size: 0.95rem; }
 
 /* ---------- list ---------- */
-.site { border-block-end: 1px solid var(--rule); }
+/* --tools-h is the height of the pinned search bar, set in app.js, so an opened site is not hidden behind it. */
+.site { border-block-end: 1px solid var(--rule); scroll-margin-block-start: var(--tools-h, 9rem); }
 .site-head { appearance: none; inline-size: 100%; text-align: start; font: inherit; color: inherit; background: none; border: 0; padding: 0.8rem 1.1rem; cursor: pointer; display: grid; grid-template-columns: 1.6rem minmax(0, 1fr); column-gap: 0.7rem; align-items: start; }
 .site-head:hover { background: #f3f7f6; }
 .site-mark { inline-size: 1.4rem; block-size: 1.4rem; margin-block-start: 0.15rem; }
